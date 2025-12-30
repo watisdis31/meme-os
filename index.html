@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>MemeOS 98</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/png" href="/assets/icons8-windows-98-48.png">
+  </head>
+  <body>
+    <!-- BOOT SCREEN -->
+    <div id="boot">
+      <p>MemeOS 98</p>
+      <p>Loading system files...</p>
+      <p>Loading memes...</p>
+    </div>
+
+    <!-- DESKTOP -->
+    <div id="desktop" class="hidden">
+      <!-- ICONS -->
+      <div class="icon" data-video="rickroll.mp4">
+        <span>💻</span>
+        <p>My Computer</p>
+      </div>
+
+      <div class="icon" data-video="shake.mp4">
+        <span>🗑️</span>
+        <p>Recycle Bin</p>
+      </div>
+
+      <div class="icon" data-video="josh-whistle.mp4">
+        <span>🎬</span>
+        <p>Media Player</p>
+      </div>
+
+      <div class="icon shutdown">
+        <span>⏻</span>
+        <p>Shutdown</p>
+      </div>
+
+      <!-- TASKBAR -->
+      <div id="taskbar">
+        <div id="start-btn">
+          <strong>Start</strong>
+        </div>
+
+        <div class="taskbar-text">MemeOS 98</div>
+      </div>
+
+      <!-- START MENU -->
+      <div id="start-menu" class="hidden">
+        <div class="start-item">Programs</div>
+        <div class="start-item">Settings</div>
+        <div class="start-item shutdown-item" id="start-shutdown">
+          Shut Down...
+        </div>
+      </div>
+    </div>
+
+    <!-- SHUTTING DOWN SCREEN -->
+    <div id="shutdown-screen">
+      <p>Windows is shutting down…</p>
+    </div>
+
+    <!-- THWOMP FULLSCREEN -->
+    <div id="thwomp">
+      <video id="thwompVideo" src="assets/thwomp.mp4" muted loop></video>
+      <div class="thwomp-text">
+        A fatal error has occurred.<br />
+        Thwomp has been deployed.
+      </div>
+    </div>
+
+    <!-- SHUTDOWN CONFIRM DIALOG -->
+    <div id="shutdown-dialog" class="hidden">
+      <div class="dialog-window">
+        <div class="title-bar">
+          <span>Shut Down Windows</span>
+          <button class="close-btn">X</button>
+        </div>
+
+        <div class="dialog-body">
+          <p>Are you sure you want to shut down MemeOS?</p>
+        </div>
+
+        <div class="dialog-actions">
+          <button id="confirm-shutdown">Yes</button>
+          <button id="cancel-shutdown">No</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
