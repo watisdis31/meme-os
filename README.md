@@ -22,12 +22,12 @@ https://meme-os-blush.vercel.app
 
 ## 🧠 Features
 
-- 🟦 Authentic Windows 95/98–style UI  
+- 🟦 "Authentic" Windows 95/98–style UI  
 - 🖱️ Draggable windows  
 - 🎬 Meme-powered “applications”  
 - 🔘 Fully custom **Win95-style shutdown dialog** (no browser alerts)
 - 💥 Fake shutdown → **Thwomp incident**
-- ⌨️ Keyboard support (Enter = Yes, Esc = No)
+- ⌨️ Keyboard support (Enter = Yes, Esc = No) <-- Only on shutdown pop-up
 - 🎨 Real bitmap-style Win98 font
 - 😈 Absolutely not an actual OS
 
